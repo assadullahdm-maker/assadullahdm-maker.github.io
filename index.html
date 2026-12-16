@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honk Out! Car Jam Escape 3D – Free Bus Parking Jam Puzzle Game</title>
+<meta name="description" content="Honk Out! is a free 3D car jam puzzle. Tap cars out of the parking jam, park at the station and fill every bus with matching riders. 5 cities, power-ups, offline play. iPhone and Android.">
+<meta name="keywords" content="car jam, car jam escape, bus jam, parking jam, bus parking game, car parking puzzle, traffic escape, color sort puzzle, unblock car game, offline puzzle game">
+<link rel="canonical" href="https://assadullahdm-maker.github.io/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#4d97fe">
+<!-- Smart App Banner on iPhone Safari: put the App Store id here after publishing -->
+<!-- <meta name="apple-itunes-app" content="app-id=APP_STORE_ID"> -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Honk Out! Car Jam Escape 3D">
+<meta property="og:description" content="Tap cars out of the jam and fill every bus with matching riders. A free, relaxing 3D parking puzzle.">
+<meta property="og:image" content="https://assadullahdm-maker.github.io/img/og.jpg">
+<meta property="og:url" content="https://assadullahdm-maker.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":["VideoGame","MobileApplication"],"name":"Honk Out! Car Jam Escape 3D","alternateName":["Honk Out","Honk Out Car Jam","Honk Out Bus Parking"],
+  "description":"Free 3D car jam puzzle game. Tap cars, vans and buses out of the parking jam and fill every bus with matching riders.",
+  "applicationCategory":"GameApplication","genre":["Puzzle","Casual"],"operatingSystem":"iOS, Android","gamePlatform":["iPhone","Android"],
+  "playMode":"SinglePlayer","contentRating":"4+","image":"https://assadullahdm-maker.github.io/img/icon-256.png",
+  "screenshot":["https://assadullahdm-maker.github.io/img/01-play.jpg","https://assadullahdm-maker.github.io/img/02-heart.jpg","https://assadullahdm-maker.github.io/img/03-vip.jpg"],
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://assadullahdm-maker.github.io/"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Is Honk Out! free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Honk Out! is free to download and play. It is supported by optional ads."}},
+  {"@type":"Question","name":"Can I play Honk Out! offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. All levels play without Wi-Fi or mobile data."}},
+  {"@type":"Question","name":"How do you play a car jam game?","acceptedAnswer":{"@type":"Answer","text":"Each car can only drive the way its arrow points. Tap cars in the right order to get them out of the jam, park them at the station, and let riders of the same color board. Clear the whole line of riders to win."}},
+  {"@type":"Question","name":"What are the power-ups?","acceptedAnswer":{"@type":"Answer","text":"Refresh gives the cars new colors, VIP Bus takes the next 10 riders of any color, Sort lines the riders up by color, and Hint shows the best car to tap next."}},
+  {"@type":"Question","name":"Is Honk Out! on iPhone and Android?","acceptedAnswer":{"@type":"Answer","text":"Honk Out! is on the App Store for iPhone. The Android version for Google Play is coming soon."}}
+ ]}
+]}
+</script>
+<style>
+@font-face{font-family:Lilita;src:url(fonts/lilita.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/fredoka.woff2) format('woff2');font-display:swap}
+:root{--ink:#1c2541;--coral:#ff6b4a;--gold:#ffc83d;--mint:#2ec4a6;--cream:#fff8ec;--sky:#4d97fe}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 Fredoka,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+a{color:inherit}
+.hero{background:linear-gradient(160deg,#4d97fe,#8fd3f4 60%,#ffe9a8);padding:48px 20px 0;overflow:hidden;text-align:center}
+.hero img.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{font:400 clamp(44px,9vw,78px)/1 Lilita,sans-serif;color:var(--coral);margin:18px 0 4px;text-shadow:0 5px 0 var(--ink);-webkit-text-stroke:2px var(--ink)}
+.sub{font:400 clamp(22px,4.5vw,32px) Lilita,sans-serif;color:var(--gold);-webkit-text-stroke:1.2px var(--ink);margin:0 0 14px}
+.lead{max-width:620px;margin:0 auto 22px;font-size:19px;color:#13203d}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.store{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:14px;padding:10px 20px;min-width:200px;justify-content:center;font-weight:600}
+.store small{display:block;font-size:12px;font-weight:400;opacity:.8;line-height:1.1}
+.store span{text-align:left;line-height:1.15;font-size:20px}
+.store.soon{opacity:.55;pointer-events:none}
+.shots{display:flex;gap:16px;justify-content:center;padding:0 16px;margin-bottom:-60px}
+.shots img{width:min(30vw,230px);border-radius:26px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.shots img:nth-child(2){transform:translateY(-24px)}
+main{max-width:980px;margin:0 auto;padding:100px 20px 40px}
+h2{font:400 34px Lilita,sans-serif;text-align:center;margin:40px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border-radius:22px;padding:20px;box-shadow:0 5px 0 #efe3cc}
+.card h3{margin:6px 0 4px;font-size:20px}
+.card p{margin:0;color:#3b4566}
+.emoji{font-size:34px}
+ol.how{max-width:680px;margin:0 auto;padding-left:22px}
+ol.how li{margin:8px 0}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:6px 4px 16px;scroll-snap-type:x mandatory}
+.gallery img{height:460px;border-radius:22px;scroll-snap-align:center;flex:none}
+details{background:#fff;border-radius:18px;padding:14px 18px;margin:10px auto;max-width:720px;box-shadow:0 4px 0 #efe3cc}
+summary{font-weight:600;cursor:pointer}
+footer{text-align:center;padding:30px 20px 50px;color:#5b6480;font-size:15px}
+footer a{margin:0 8px}
+@media(max-width:600px){.shots img{width:42vw}.shots img:nth-child(3){display:none}.gallery img{height:380px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="icon" src="img/icon-256.png" alt="Honk Out! app icon" width="112" height="112">
+  <h1>Honk Out!</h1>
+  <p class="sub">Car Jam Escape 3D</p>
+  <p class="lead">The parking lot is jammed and the riders are grumpy! Tap cars, vans and buses out of the jam, park them at the station and fill every seat with matching riders. A free, relaxing 3D bus parking puzzle.</p>
+  <div class="cta">
+    <a class="store" id="ios" href="#" aria-label="Download on the App Store"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.2zM13.9 5c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+    <a class="store soon" id="android" href="#" aria-label="Google Play, coming soon"><svg width="24" height="26" viewBox="0 0 24 26"><path d="M1 1l12 12L1 25c-.4-.2-.6-.7-.6-1.2V2.2c0-.5.2-1 .6-1.2z" fill="#2ec4a6"/><path d="M17 9l-4 4 4 4 4.4-2.5c1.1-.6 1.1-2.4 0-3z" fill="#ffc83d"/><path d="M13 13L1 25c.4.2 1 .2 1.5-.1L17 17z" fill="#ff6b4a"/><path d="M13 13L1 1c.4-.2 1-.2 1.5.1L17 9z" fill="#4d97fe"/></svg><span><small>Coming soon on</small>Google Play</span></a>
+  </div>
+  <div class="shots">
+    <img src="img/02-heart.jpg" alt="Honk Out! heart shaped car jam level" width="230" loading="eager">
+    <img src="img/01-play.jpg" alt="Tap cars to drive them out of the parking jam" width="230" loading="eager">
+    <img src="img/03-vip.jpg" alt="VIP bus power-up picking up riders" width="230" loading="eager">
+  </div>
+</header>
+
+<main>
+  <h2>Why players love it</h2>
+  <div class="grid">
+    <div class="card"><div class="emoji">🚗</div><h3>Chunky 3D toy cars</h3><p>Cute cars, vans and buses that bump, honk and zoom away. Every tap feels great.</p></div>
+    <div class="card"><div class="emoji">🧩</div><h3>Hundreds of levels</h3><p>Car jam puzzles in fun lot shapes: hearts, rings, diamonds and more. Easy to learn, hard to master.</p></div>
+    <div class="card"><div class="emoji">🌍</div><h3>World tour</h3><p>Travel through Maple Harbor, Sakura Hills, Dune Oasis, Frost Peak and Neon Bay.</p></div>
+    <div class="card"><div class="emoji">⚡</div><h3>Power-ups</h3><p>Refresh, VIP Bus, Sort and Hint help you out of the trickiest traffic jams.</p></div>
+    <div class="card"><div class="emoji">🎁</div><h3>Daily rewards</h3><p>Free daily gifts, a lucky wheel, and a skin store for your cars and riders.</p></div>
+    <div class="card"><div class="emoji">✈️</div><h3>Play offline</h3><p>No Wi-Fi needed. Perfect for the bus, the train or a quick brain break.</p></div>
+  </div>
+
+  <h2>How to play</h2>
+  <ol class="how">
+    <li>Every car can only drive the way its <strong>arrow</strong> points. Tap it to drive out of the jam.</li>
+    <li>Blocked? It bumps back with a <strong>honk</strong>, so plan your order.</li>
+    <li>Parked cars pick up riders of the <strong>same color</strong> from the line.</li>
+    <li>A full car drives away and frees its parking space.</li>
+    <li>Get every rider on board to win. Run out of spaces and it's game over!</li>
+  </ol>
+
+  <h2>Screenshots</h2>
+  <div class="gallery">
+    <img src="img/01-play.jpg" alt="Car jam escape gameplay" loading="lazy">
+    <img src="img/02-heart.jpg" alt="Heart shaped parking jam level" loading="lazy">
+    <img src="img/03-vip.jpg" alt="VIP bus parking power-up" loading="lazy">
+    <img src="img/04-neon_play.jpg" alt="Neon Bay city level at night" loading="lazy">
+    <img src="img/06-store.jpg" alt="Car and rider skin store" loading="lazy">
+  </div>
+
+  <h2>FAQ</h2>
+  <details><summary>Is Honk Out! free?</summary><p>Yes. Honk Out! is free to download and play. It is supported by optional ads.</p></details>
+  <details><summary>Can I play offline?</summary><p>Yes. All levels play without Wi-Fi or mobile data.</p></details>
+  <details><summary>How do you play a car jam game?</summary><p>Each car can only drive the way its arrow points. Tap cars in the right order to get them out of the jam, park them at the station, and let riders of the same color board. Clear the whole line of riders to win.</p></details>
+  <details><summary>What do the power-ups do?</summary><p>Refresh gives the cars new colors, VIP Bus takes the next 10 riders of any color, Sort lines the riders up by color, and Hint shows the best car to tap next.</p></details>
+  <details><summary>Is it on iPhone and Android?</summary><p>Honk Out! is on the App Store for iPhone. The Android version for Google Play is coming soon.</p></details>
+</main>
+
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a><!-- SUPPORT_EMAIL --></p>
+  <p>© 2026 Honk Out!</p>
+</footer>
+<script>
+// Store links: fill in after publishing; empty = button stays "coming soon".
+const LINKS={ios:'',android:''};
+for(const k in LINKS){const a=document.getElementById(k);if(LINKS[k]){a.href=LINKS[k];a.classList.remove('soon')}else a.classList.add('soon')}
+</script>
+</body>
+</html>
